@@ -1,0 +1,6 @@
+{
+  "name": "AquaHarvest — Fish Farming & Aquaculture Platform",
+  "description": "Complete commercial website, product catalogue, quotation & service request system, and admin dashboard for a professional fish farming and aquaculture business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
